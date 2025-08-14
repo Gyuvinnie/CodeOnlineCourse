@@ -1,5 +1,6 @@
 {
   "expo": {
+    "platforms": ["ios", "android"],
     "name": "mobile",
     "slug": "mobile",
     "version": "1.0.0",
@@ -23,7 +24,14 @@
       "edgeToEdgeEnabled": true
     },
     "web": {
+      "bundler": "metro",
       "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "WEBSITE_URL": "http://172.20.10.9:5173/"
     }
   }
 }
